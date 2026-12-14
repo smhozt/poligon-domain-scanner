@@ -1,16 +1,16 @@
 {
-  "total_domains": 2442,
+  "total_domains": 2482,
   "by_brand": {
-    "betsat": 817,
-    "superbetin": 2172,
-    "turkbet": 118
+    "betsat": 821,
+    "superbetin": 2205,
+    "turkbet": 121
   },
   "by_source": {
     "superbetin": 752,
     "betsat": 509,
-    "turkbet": 364,
-    "google": 1482
+    "turkbet": 367,
+    "google": 1519
   },
-  "last_report": "07.12.2026",
-  "week": 50
+  "last_report": "14.12.2026",
+  "week": 51
 }
